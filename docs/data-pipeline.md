@@ -73,7 +73,7 @@ scripts/data/
 
 ## Licence / credit
 
-Redistribution of Copernicus Marine products is allowed under the [CMEMS licence](https://marine.copernicus.eu/user-corner/service-commitments-and-licence) with mandatory credit. Demo UI already carries the credit line; lock DOIs into `manifest.json` after fetch.
+Redistribution of Copernicus Marine products is allowed under the [CMEMS licence](https://marine.copernicus.eu/user-corner/service-commitments-and-licence) with mandatory credit. Show the standard “Generated using E.U. Copernicus Marine Service Information” line only when `manifest.kind` is `real`. The synthetic default uses a labeled-fixture credit instead. Lock DOIs into `manifest.json` after fetch.
 
 ## Size budget
 

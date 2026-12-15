@@ -1,6 +1,6 @@
 # OceanDrift
 
-Exploratory map for floating-debris surface drift in a Mediterranean region, driven by real [Copernicus Marine](https://marine.copernicus.eu/) currents. Demo UI is in English. This is **not** an operational emergency forecast.
+Exploratory map for floating-debris surface drift in a Mediterranean region. The default demo loads a **labeled synthetic** current fixture so the UI and drift engine run without credentials. An optional offline pipeline can load [Copernicus Marine](https://marine.copernicus.eu/) surface currents when private credentials are available ([docs/data-pipeline.md](docs/data-pipeline.md)). Demo UI is in English. This is **not** an operational emergency forecast.
 
 | | |
 | --- | --- |
@@ -69,7 +69,7 @@ docs/           product, pipeline, validation, storyboard
 
 - Application code: [MIT](./LICENSE)
 - Workflow third-party notices: [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
-- Ocean data: [Copernicus Marine Service licence](https://marine.copernicus.eu/user-corner/service-commitments-and-licence); credit required
+- Ocean data: the shipped default fixture (`synthetic-steady`) is labeled local demo data, not a CMEMS product. When a real episode is fetched, redistribute under the [Copernicus Marine Service licence](https://marine.copernicus.eu/user-corner/service-commitments-and-licence) with mandatory credit
 - Basemap: [MapLibre demotiles](https://demotiles.maplibre.org/)
 
 ## Visibility

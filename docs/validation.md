@@ -52,6 +52,10 @@ Software WebGL is slower than GPU; FPS was not instrumented as a hard gate. Re-m
 5. Scenario frequencies and particle fractions are **not** impact probabilities.
 6. Synthetic currents are labeled and must not be presented as Copernicus downloads.
 
+## Public presentation vs loaded episode (MAC-547)
+
+Without Copernicus credentials, a clean checkout loads only `synthetic-steady` via `loadSyntheticEpisode()` in `src/data/loadEpisode.ts`. Public copy (README, meta description, UI credit) must not imply that fixture is a Copernicus observation product. The optional real-episode path remains documented in [data-pipeline.md](./data-pipeline.md).
+
 ## Gates
 
 Run on the candidate SHA before calling validation complete:

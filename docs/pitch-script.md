@@ -1,7 +1,7 @@
 # OceanDrift — two-minute pitch script (English)
 
 **Status:** Ready for Iker to rehearse and submit. **Do not send** to organizers from this agent.  
-**Data honesty:** Demo currently uses a **labeled synthetic** current fixture until a real Copernicus episode is fetched with private credentials. Credit CMEMS in the UI; say “synthetic labeled fixture” aloud if still true at pitch time.
+**Data honesty:** Demo currently uses a **labeled synthetic** current fixture until a real Copernicus episode is fetched with private credentials. Keep the synthetic banner/credit on screen; say “synthetic labeled fixture” aloud. Use the standard CMEMS credit line only when a real episode is loaded.
 
 ## Timing
 
@@ -16,7 +16,7 @@
 
 ## Closing line
 
-“OceanDrift turns Copernicus Marine surface currents into an honest, inspectable debris-drift sketch for Mediterranean planners.”
+“OceanDrift is an honest, inspectable debris-drift sketch for Mediterranean planners — synthetic fixture today, Copernicus Marine currents when the offline episode is fetched.”
 
 ## Forbidden phrases
 

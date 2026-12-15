@@ -76,7 +76,9 @@ Still blocked without organizer confirmation: claiming official participation, p
 
 ## Attribution reminder for the demo
 
-Use CMEMS credit in the UI/footer, e.g.:
+When a **real** Copernicus episode is loaded, use CMEMS credit in the UI/footer, e.g.:
 
 > Generated using E.U. Copernicus Marine Service Information  
 > Product: MEDSEA_ANALYSISFORECAST_PHY_006_013 (dataset DOI/link to be filled when the episode fixture is locked)
+
+While the checkout still loads the labeled synthetic fixture, keep the synthetic banner/credit instead — do not present the generation credit as if the currents came from CMEMS.
