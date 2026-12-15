@@ -69,7 +69,7 @@ docs/           product, pipeline, validation, storyboard
 
 - Application code: [MIT](./LICENSE)
 - Workflow third-party notices: [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
-- Ocean data: [Copernicus Marine Service licence](https://marine.copernicus.eu/user-corner/service-commitments-and-licence); credit required
+- Ocean data: the shipped default fixture (`synthetic-steady`) is labeled local demo data, not a CMEMS product. When a real episode is fetched, redistribute under the [Copernicus Marine Service licence](https://marine.copernicus.eu/user-corner/service-commitments-and-licence) with mandatory credit
 - Basemap: [MapLibre demotiles](https://demotiles.maplibre.org/)
 
 ## Visibility
