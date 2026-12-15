@@ -21,7 +21,7 @@ Floating litter and debris move with surface currents. Coastal managers, marine 
 | Region | Western Mediterranean coastal box (exact bbox locked with the episode fixture in MAC-361) |
 | Phenomenon | Floating debris / litter surface drift (exploratory advection + optional parametrised dispersion) |
 | Horizon | 24 / 48 / 72 hours within dataset coverage |
-| Data product | MEDSEA_ANALYSISFORECAST_PHY_006_013 — surface currents (`u`/`v`); preferred hourly 2D currents dataset once fixture size is validated |
+| Data product | Checkout demo: labeled synthetic fixture (`synthetic-steady`). Target real product after offline fetch: MEDSEA_ANALYSISFORECAST_PHY_006_013 — surface currents (`u`/`v`); preferred hourly 2D currents dataset once fixture size is validated |
 | Interaction | Map-first: set origin, play / pause / reset / scrub, compare scenarios, inspect exposure candidates |
 | Output | Deterministic run JSON + printable HTML summary with parameters, dataset hash, metrics, limitations |
 
