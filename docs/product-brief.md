@@ -6,7 +6,7 @@
 
 ## Problem
 
-Floating litter and debris move with surface currents. Coastal managers, marine protected-area staff, and response planners need a fast, transparent way to explore **where debris released at a known origin might travel over the next 24–72 hours**, using real Copernicus Marine currents — without treating the result as an operational forecast.
+Floating litter and debris move with surface currents. Coastal managers, marine protected-area staff, and response planners need a fast, transparent way to explore **where debris released at a known origin might travel over the next 24–72 hours**, using surface-current fixtures — a labeled synthetic demo by default, or Copernicus Marine currents when a real episode is fetched — without treating the result as an operational forecast.
 
 ## User
 
@@ -29,7 +29,7 @@ Floating litter and debris move with surface currents. Coastal managers, marine 
 
 1. **Problem (15 s)** — Floating debris; need regional awareness, not beach-level arrival claims.  
 2. **Incident (20 s)** — Drop origin on the map; show UTC time and horizon.  
-3. **48 h drift (40 s)** — Play particles driven by Copernicus currents (fixture, not live download).  
+3. **48 h drift (40 s)** — Play particles driven by the loaded current fixture (synthetic by default; Copernicus when fetched offline — never a live download in the demo).  
 4. **Sensitivity (25 s)** — Toggle a bounded origin/time or dispersion variant; same data versions.  
 5. **Exposure (15 s)** — Highlight coast / protected-area candidates touched by trajectories.  
 6. **Limits + next step (15 s)** — State exploratory nature; show export / credit / dataset id.
@@ -51,4 +51,4 @@ Floating litter and debris move with surface currents. Coastal managers, marine 
 
 ## Success for the demo
 
-Clean checkout, reproducible fixture, physics tests on analytic fields, usable map UI, honest limitations, two-minute pitch with real data, adversary review on the final commit.
+Clean checkout, reproducible fixture, physics tests on analytic fields, usable map UI, honest limitations (synthetic labeled unless a real episode is loaded), two-minute pitch with clear data provenance, adversary review on the final commit.

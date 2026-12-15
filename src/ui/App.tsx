@@ -379,7 +379,16 @@ export function App() {
           </p>
         </div>
         <p className="credit">
-          Generated using E.U. Copernicus Marine Service Information · Map tiles:{' '}
+          {episode.manifest.kind === 'synthetic' ? (
+            <>
+              Demo currents are a labeled synthetic fixture — not Copernicus observations.
+              Optional real episodes use E.U. Copernicus Marine Service products · Map tiles:{' '}
+            </>
+          ) : (
+            <>
+              Generated using E.U. Copernicus Marine Service Information · Map tiles:{' '}
+            </>
+          )}
           <a href="https://demotiles.maplibre.org/" target="_blank" rel="noreferrer">
             MapLibre demotiles
           </a>

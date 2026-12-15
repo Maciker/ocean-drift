@@ -1,6 +1,6 @@
 # OceanDrift
 
-Exploratory map for floating-debris surface drift in a Mediterranean region, driven by real [Copernicus Marine](https://marine.copernicus.eu/) currents. Demo UI is in English. This is **not** an operational emergency forecast.
+Exploratory map for floating-debris surface drift in a Mediterranean region. The default demo loads a **labeled synthetic** current fixture so the UI and drift engine run without credentials. An optional offline pipeline can load [Copernicus Marine](https://marine.copernicus.eu/) surface currents when private credentials are available ([docs/data-pipeline.md](docs/data-pipeline.md)). Demo UI is in English. This is **not** an operational emergency forecast.
 
 | | |
 | --- | --- |

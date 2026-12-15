@@ -15,6 +15,10 @@ test.describe('The static OceanDrift demo', () => {
     await page.goto('/')
 
     await expect(page.getByRole('status').first()).toContainText(/synthetic/i)
+    await expect(page.locator('.credit')).toContainText(/labeled synthetic fixture/i)
+    await expect(page.locator('.credit')).not.toContainText(
+      'Generated using E.U. Copernicus Marine Service Information',
+    )
     await expect(page.getByRole('heading', { level: 1 })).toContainText(
       'Mediterranean surface currents',
     )
